@@ -1,0 +1,21 @@
+Sample Code
+----
+string inputVal = "123456";
+
+var intVal = inputVal.ToInt();
+var doubleVal = inputVal.ToDouble();
+
+if ( intVal.IsNumeric())
+   Console.WriteLine("String converted to int value  " + intVal.ToString() + " is valid.");
+
+if (doubleVal.IsNumeric())
+    Console.WriteLine("String converted to double value " + doubleVal.ToString() + " is valid.");
+          
+Console.ReadLine();
+
+----
+Output
+----
+String converted to int value  123456 is valid.
+String converted to double value 123456 is valid.
+----

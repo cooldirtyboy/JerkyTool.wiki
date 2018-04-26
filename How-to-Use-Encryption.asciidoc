@@ -1,0 +1,18 @@
+----
+string plainText = "mypassword";
+
+var encryted = plainText.ToEncrypt();
+var decrypted = encryted.ToDecrypt();
+
+Console.WriteLine("Plain text value : " + plainText);
+Console.WriteLine("Encrypted value : " + encryted);
+Console.WriteLine("Decrypted value : " + decrypted);
+Console.ReadLine();
+
+----
+----
+Output
+Plain text value : mypassword
+Encrypted value : pgKdnp0JVx5q7B4cIho8ivMD3QobohN0LCbzvChCox4=
+Decrypted value : mypassword
+----

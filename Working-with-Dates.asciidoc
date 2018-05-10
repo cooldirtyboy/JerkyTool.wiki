@@ -1,0 +1,14 @@
+*How to Calculate Age*
+
+Sample Code
+----
+var age = "12/25/2000".ToDate().AgeCalculate();
+                      
+Console.WriteLine("Your age : " + age);
+Console.ReadLine();
+
+----
+Output
+----
+Your age : 17
+----

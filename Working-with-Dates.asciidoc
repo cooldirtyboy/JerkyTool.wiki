@@ -6,9 +6,27 @@ var age = "12/25/2000".ToDate().AgeCalculate();
                       
 Console.WriteLine("Your age : " + age);
 Console.ReadLine();
-
 ----
 Output
 ----
 Your age : 17
+----
+
+*How to Compute between 2 dates*
+
+Sample Code
+----
+// Set initial values
+var dt = DateTime.Now;
+var dt2Compute = dt.AddDays(-20);
+
+// Compute the 2 dates
+var result = dt.DateDiff(dt2Compute, DateInterval.Day);
+                      
+Console.WriteLine("Day Diff is : " + result);
+Console.ReadLine();
+----
+Output
+----
+Days Dif : -20
 ----

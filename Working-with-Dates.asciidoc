@@ -30,3 +30,21 @@ Output
 ----
 Days Diff : -20
 ----
+
+*How to get the 1st day of the Month*
+
+Sample Code
+----
+// Set initial values            
+var dt = new DateTime(2018, 5, 10);
+
+// Get First day of the month
+var result = dt.FirstDayOfMonth();
+                      
+Console.WriteLine("Result :" + result);
+Console.ReadLine();
+----
+Output
+----
+Result : 5/1/2018 12:00:00 AM
+----

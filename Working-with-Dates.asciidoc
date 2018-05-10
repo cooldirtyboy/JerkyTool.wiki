@@ -48,3 +48,21 @@ Output
 ----
 Result : 5/1/2018 12:00:00 AM
 ----
+
+*How to get the 1st day of the week*
+
+Sample Code
+----
+// Set initial values            
+var dt = new DateTime(2018, 5, 10);
+
+// Get First day of the week
+var result = dt.FirstDayOfWeek();
+                      
+Console.WriteLine("Result :" + result);
+Console.ReadLine();
+----
+Output
+----
+Result : 5/7/2018 12:00:00 AM
+----

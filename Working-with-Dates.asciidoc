@@ -28,5 +28,5 @@ Console.ReadLine();
 ----
 Output
 ----
-Days Dif : -20
+Days Diff : -20
 ----

@@ -1,0 +1,33 @@
+Entries for App.config / Web.config 
+----
+<configSections>
+    <sectionGroup name="applicationSettings" type="System.Configuration.ApplicationSettingsGroup, System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" >
+      <section name="JerkyTool.Properties.Settings" type="System.Configuration.ClientSettingsSection, System, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" requirePermission="false" />
+    </sectionGroup>
+  </configSections>
+
+  <applicationSettings>
+    <JerkyTool.Properties.Settings>
+      <setting name="DefaultDomain" serializeAs="String">
+        <value>notlocalhost</value>
+      </setting>
+      <setting name="LogFile" serializeAs="String">
+        <value>log/merchant.log</value>
+      </setting>
+      <setting name="MaxRolledLogCount" serializeAs="String">
+        <value>10</value>
+      </setting>
+      <setting name="MaxLogSize" serializeAs="String">
+        <value>10000000</value>
+      </setting>
+      <setting name="MsgFormat" serializeAs="String">
+        <value>%date : %message</value>
+      </setting>
+      <setting name="MsgDateFormat" serializeAs="String">
+        <value>MMM-dd-yyyy hh:mm:ss.f</value>
+      </setting>
+      <setting name="MsgShowInConsole" serializeAs="String">
+        <value>True</value>
+      </setting>
+    </JerkyTool.Properties.Settings>
+  </applicationSettings>
